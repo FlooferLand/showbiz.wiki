@@ -3,10 +3,6 @@ Showbiz uses both a datapack and a resourcepack to define new bots, props, and a
 
 You don't need to bundle these inside a mod, but that does allow for more easy distribution on platforms such as Modrinth.
 
-> [!WARNING]
-> Addon creation is still undocumented. <br/>
-> Consider joining our [Discord server](https://discord.gg/K7r6uHT6Xd) for support!
-
 > [!NOTE]
 > For the sake of clarity, paths showcased below will start with `assets:` to make it clear I'm referring to your resourcepack, or `data:` for the datapack.
 
@@ -51,3 +47,7 @@ Inside your resource pack:
 4. Make a `bitmap.bits` file and define all of the "bit to movement" translations there.
    - I HIGHLY encourage you to use the [VSCode extension I developed](https://marketplace.visualstudio.com/items?itemName=FlooferLand.showbiz) for this, as it provides autocompletion and some error highlighting.
    - An example bits file is available [here](https://github.com/FlooferLand/showbiz/blob/main/src/main/resources/assets/showbiz/showbiz/bots/billy_bob/bitmap.bits) _(or browse this mod's repository and look inside `src/main/resources/assets/showbiz/showbiz/*`)_
+
+> [!WARNING]
+> Addon creation is still somewhat undocumented. <br/>
+> Consider joining our [Discord server](https://discord.gg/K7r6uHT6Xd) for support!
