@@ -1,6 +1,6 @@
 <a href="https://github.com/FlooferLand/showbiz/wiki">
   <div align="center">
-    <img alt="Showbiz Pizza Place Experience sign" src="https://github.com/FlooferLand/showbiz/blob/main/marketing/header.webp?raw=true" style="image-rendering: pixelated; width: 50%; aspect-ratio: 16 / 9; height: auto" />
+    <img alt="Showbiz Pizza Place Experience sign" src="https://github.com/FlooferLand/showbiz/blob/main/marketing/header.webp?raw=true" style="image-rendering: pixelated" width="480" height="240" />
   </div>
 </a>
 
