@@ -1,0 +1,7 @@
+In order to upload a show to a reel:
+1. Hold a reel in your hand
+2. Run `/showbiz reelupload` and click on a tape's name.
+
+![WEBP animation showing the command](https://github.com/user-attachments/assets/439fd418-dd19-4889-923d-6d13a24f672f)
+
+Alternatively, you can also run `/showbiz reelupload <name>`, for instance `/showbiz reelupload 12 Days of Christmas (Sun & Moon version).rshw`
