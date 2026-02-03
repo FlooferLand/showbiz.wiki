@@ -1,5 +1,7 @@
 <a href="https://github.com/FlooferLand/showbiz/wiki">
-<img alt="Showbiz Pizza Place Experience sign" src="https://github.com/FlooferLand/showbiz/blob/main/marketing/header.webp?raw=true" style="image-rendering: pixelated" width="20%" />
+  <div align="center">
+    <img alt="Showbiz Pizza Place Experience sign" src="https://github.com/FlooferLand/showbiz/blob/main/marketing/header.webp?raw=true" style="image-rendering: pixelated" width="20%" />
+  </div>
 </a>
 
 - [Uploading shows](https://github.com/FlooferLand/showbiz/wiki/Uploading-shows)
