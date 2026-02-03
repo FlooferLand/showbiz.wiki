@@ -4,7 +4,12 @@
   </div>
 </a>
 
-### Wiki pages
+### User pages
 
 - [Uploading shows](https://github.com/FlooferLand/showbiz/wiki/Uploading-shows)
 - [Setting up shows](https://github.com/FlooferLand/showbiz/wiki/Setting-up-shows)
+
+### Addon creation
+
+- [Setting up a project](https://github.com/FlooferLand/showbiz/wiki/Addon-setup)
+
