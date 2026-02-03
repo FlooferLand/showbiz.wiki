@@ -1,5 +1,6 @@
 <img alt="Showbiz Pizza Place Experience sign" src="https://github.com/FlooferLand/showbiz/blob/main/marketing/header.webp?raw=true" style="image-rendering: pixelated" width="20%" /> _+ WIKI_
-<br/> <br/>
+<hr/>
+<br/>
 
 Welcome to the Showbiz mod wiki!
 
