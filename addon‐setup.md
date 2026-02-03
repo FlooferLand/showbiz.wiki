@@ -1,0 +1,1 @@
+_NOTE:_ Addon creation is still somewhat undocumented, consider joining our [Discord server](https://discord.gg/K7r6uHT6Xd) for support!
