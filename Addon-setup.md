@@ -1,1 +1,52 @@
-_NOTE:_ Addon creation is still somewhat undocumented, consider joining our [Discord server](https://discord.gg/K7r6uHT6Xd) for support!
+### Info
+Showbiz uses both a datapack and a resourcepack to define new bots, props, and all sorts.
+
+You don't need to bundle these inside a mod, but that does allow for more easy distribution on platforms such as Modrinth.
+
+> [!WARNING]
+> Addon creation is still undocumented. <br/>
+> Consider joining our [Discord server](https://discord.gg/K7r6uHT6Xd) for support!
+
+> [!NOTE]
+> For the sake of clarity, paths showcased below will start with `assets:` to make it clear I'm referring to your resourcepack, or `data:` for the datapack.
+
+### Basic pack setup
+1. Make a datapack and a resourcepack for your addon
+2. Inside your pack ID folder, make a folder called `showbiz` _(so it's for example `mypack/showbiz/`)_
+
+### Bots
+Inside your datapack:
+1. Create an addon definition file _(`data:mypack/showbiz/showbiz.addon.toml`)_
+2. There is no toml scheme yet so, just copy and modify the block below into that file:
+   ```toml
+   [addon]
+   id = "mypack"
+   name = "My pack!"
+   authors = ["Beach Bear fan 123"]
+   version = "1.0.0"
+   description = '''
+    Adds a thousand variations of Beach Bear (real)
+   '''
+   format = 1
+   ```
+3. Create a bot definition file _(`data:mypack/showbiz/bots.toml`)_
+   ```toml
+   [beach_bear_472]
+   name = "Beach Bear (472)"
+   authors = ["Beach Bear fan 123"]
+   accepts.rockafire = true
+   accepts.fnaf1 = true
+
+   # [..] - other bots listed in this file as well
+   ```
+
+Inside your resource pack:
+1. Make a folder with your bot's ID _(`beach_bear_472` in our case)_ inside `assets:mypack/showbiz/bots/`
+2. Make the following folders inside: `models`, `textures`. Then drag your model and texture(s) in respectively.
+3. Make an `assets.toml`
+   ```toml
+   [variants.default]
+   texture = "beach_bear_472"
+   ```
+4. Make a `bitmap.bits` file and define all of the "bit to movement" translations there.
+  - I HIGHLY encourage you to use the [VSCode extension I developed](https://marketplace.visualstudio.com/items?itemName=FlooferLand.showbiz) for this, as it provides autocompletion and some error highlighting.
