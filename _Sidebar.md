@@ -13,3 +13,6 @@
 
 - [Setting up a project](https://github.com/FlooferLand/showbiz/wiki/Addon-setup)
 
+> **NOTE**
+> 
+> Avoid saving any links to pages on this wiki, as the links may break in the future
