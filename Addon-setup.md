@@ -45,11 +45,11 @@ Inside your resource pack:
    [variants.default]
    texture = "beach_bear_472"
    ```
-4. Make a `bitmap.bits` file and define all of the "bit to movement" translations there.
-   - I HIGHLY encourage you to use the [VSCode extension I developed](https://marketplace.visualstudio.com/items?itemName=FlooferLand.showbiz) for this, as it provides autocompletion and some error highlighting.
-   - An example bits file is available [here](https://github.com/FlooferLand/showbiz/blob/main/src/main/resources/assets/showbiz/showbiz/bots/billy_bob/bitmap.bits) _(or browse this mod's repository and look inside `src/main/resources/assets/showbiz/showbiz/*`)_
+4. Make a `bitmap.bits` file and define all of the "bit to movement" translations there. <br/>
+   For more information, look at the [guide for working with the format](https://github.com/FlooferLand/showbiz/wiki/Bitmap-format)
 
 This is what your resource pack hierarchy should look like for a bot whose ID is `billy_bob`:
+
 <img width="333" height="277" alt="image" src="https://github.com/user-attachments/assets/d85c6236-8401-4c0b-bfaf-13e1f1cf9a33" />
 
 
