@@ -15,21 +15,22 @@ An example bits file is available [here](https://github.com/FlooferLand/showbiz/
 
 Say we are working with this file:
 
-<img height="400px" alt="image" src="https://github.com/user-attachments/assets/cd524d35-f43b-4259-98f6-2530cdb4b701" />
+<img height="320px" alt="image" src="https://github.com/user-attachments/assets/3429e178-cf8f-45f6-ab5d-6400a7e6a3ac" />
+
 
 I'll be dissecting it so its easier for you to understand how it works!
 
 1. We first set up the mappings to for example tell Showbiz we'll be using Billy Bob if players are trying to
    play a standard RR Engine tape, or Bonnie if they're trying to play a Faz-Anim tape.
 
-   <img width="213" height="67" alt="image" src="https://github.com/user-attachments/assets/ed58f55a-a82f-4710-981e-0927355c5e32" />
+   <img height="50" alt="image" src="https://github.com/user-attachments/assets/ed58f55a-a82f-4710-981e-0927355c5e32" />
 
    This is because Showbiz tries to maintain support for several RR Engine formats, as it is a bummer making a tape for one engine
    and not being able to play it on another, especially as many share common characters _(ex: both Beach Bear and Bonnie have a guitar, a body tilt movement, etc)_
 
 2. Next is a block.
    
-   <img width="289" height="127" alt="image" src="https://github.com/user-attachments/assets/882cfc58-4224-4c8f-b497-53aa8ed101f0" />
+   <img height="96" alt="image" src="https://github.com/user-attachments/assets/882cfc58-4224-4c8f-b497-53aa8ed101f0" />
 
    Blocks are responsible for performing actions when a bit value is received.
 
