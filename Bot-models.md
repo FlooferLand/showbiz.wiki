@@ -10,6 +10,9 @@ This isn't a Blockbench tutorial, so if you're stuck on using Blockbench there a
 
 Make sure to install the GeckoLib plugin and create your model using the GeckoLib Animated Model format.
 
+<a href="https://wiki.geckolib.com/docs/geckolib5/Setup/Blockbench/blockbench_plugin/">
+  <img height="96" alt="image" src="https://github.com/user-attachments/assets/b3ba6e5d-c418-4e20-aef7-aeb0d8f7654d" />
+</a>
 
 ## Requirements
 
