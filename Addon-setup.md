@@ -37,9 +37,10 @@ Inside your datapack:
    ```
 
 Inside your resource pack:
-1. Make a folder with your bot's ID _(`beach_bear_472` in our case)_ inside `assets:mypack/showbiz/bots/`
-2. Make the following folders inside: `models`, `textures`. Then drag your model and texture(s) in respectively.
-3. Make an `assets.toml`
+1. You'd first need a model, which you'll make using Blockbench with the GeckoLib plugin and use the GeckoLib Animated Model format.
+2. Make a folder with your bot's ID _(`beach_bear_472` in our case)_ inside `assets:mypack/showbiz/bots/`
+3. Make the following folders inside: `models`, `textures`. Then drag your model and texture(s) in respectively _(the `*.geo.json` for the model, etc)_
+4. Make an `assets.toml`
    ```toml
    [variants.default]
    texture = "beach_bear_472"
@@ -47,6 +48,10 @@ Inside your resource pack:
 4. Make a `bitmap.bits` file and define all of the "bit to movement" translations there.
    - I HIGHLY encourage you to use the [VSCode extension I developed](https://marketplace.visualstudio.com/items?itemName=FlooferLand.showbiz) for this, as it provides autocompletion and some error highlighting.
    - An example bits file is available [here](https://github.com/FlooferLand/showbiz/blob/main/src/main/resources/assets/showbiz/showbiz/bots/billy_bob/bitmap.bits) _(or browse this mod's repository and look inside `src/main/resources/assets/showbiz/showbiz/*`)_
+
+This is what your resource pack hierarchy should look like for a bot whose ID is `billy_bob`:
+<img width="333" height="277" alt="image" src="https://github.com/user-attachments/assets/d85c6236-8401-4c0b-bfaf-13e1f1cf9a33" />
+
 
 > [!WARNING]
 > Addon creation is still somewhat undocumented. <br/>
