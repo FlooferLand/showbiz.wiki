@@ -6,7 +6,7 @@
     - Right click on the bot to switch configurations
 3. Connect your Greybox to the Reel-To-Reel using the Wand.
     - The Greybox is responsible for processing, the Reel-To-Reel reads tape off from your reel(s)
-4. Connect an animatronic to your Greybox
+4. Connect the bot to your Greybox using the Wand
 
 ### Playback
 1. [Get a reel and upload a show to it](https://github.com/FlooferLand/showbiz/wiki/Uploading-shows)
