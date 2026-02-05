@@ -6,3 +6,6 @@ In order to upload a show to a reel:
 ![WEBP animation showing the command](https://github.com/user-attachments/assets/439fd418-dd19-4889-923d-6d13a24f672f)
 
 Alternatively, you can also run `/showbiz reelupload <name>`, for instance `/showbiz reelupload Beatles Medley.rshw`
+
+> [!NOTE]
+> Deleting the `shows` folder or the tapes inside them will break reels in the world that reference those shows.
