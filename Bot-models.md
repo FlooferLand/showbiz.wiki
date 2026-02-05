@@ -1,9 +1,9 @@
 ## Intro
 Showbiz, like all of Minecraft, requires [Blockbench](https://www.blockbench.net) for modeling, as Minecraft can only accept models that are made out of cubes.
 
-This isn't a Blockbench tutorial, so if you're stuck on using Blockbench there are several resources on YouTube!
-
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/65d2ea7f-5ebb-4921-a003-79c5b438b8ad" />
+
+This isn't a Blockbench tutorial, so if you're stuck on using Blockbench there are several resources on YouTube!
 
 
 ## Setup
