@@ -60,7 +60,7 @@ I'll be dissecting it so its easier for you to understand how it works!
 - `anim <name>` <br/>
   Plays an animation if any are found inside the bot's `models/<bot_id>.animation.json` <br/>
   Note that there are some restrictions on the animation name that you need to set up inside Blockbench:
-  - There must be two animations present, one postfixed with `on` and the other postfixed with `off`
+  - There must be two animations present, one postfixed with `on` that will be played and held when the bit first turns on, and the other postfixed with `off`
   - The animations all need to be prefixed with `animation.<bot_id>`
   
   For example, we have these in Blockbench: `animation.billy_bob.eyelids.on`, `animation.billy_bob.eyelids.off`
