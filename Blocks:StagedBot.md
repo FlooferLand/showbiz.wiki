@@ -2,3 +2,4 @@
 
 Place it down, and right-click to switch between bots.
 
+![java_YpJ0B4MNmx](https://github.com/user-attachments/assets/4a421c10-509b-459f-8ae8-624c5e134e43)
