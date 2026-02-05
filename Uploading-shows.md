@@ -7,5 +7,5 @@ In order to upload a show to a reel:
 
 Alternatively, you can also run `/showbiz reelupload <name>`, for instance `/showbiz reelupload Beatles Medley.rshw`
 
-> [!NOTE]
-> Deleting the `shows` folder or the tapes inside them will break reels in the world that reference those shows.
+> [!WARNING]
+> Deleting the `shows` folder or the show files inside will end break any reels in the world that reference those shows.
