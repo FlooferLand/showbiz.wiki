@@ -32,12 +32,20 @@ I'll be dissecting it so its easier for you to understand how it works!
    <img width="289" height="127" alt="image" src="https://github.com/user-attachments/assets/882cfc58-4224-4c8f-b497-53aa8ed101f0" />
 
    Blocks are responsible for performing actions when a bit value is received.
+
    For instance, this reacts to the `body_lean` it receives from any mapping. In our case, that is either Billy Bob's or Bonnie's `body_lean`.
 
-   The very first word here _(`any`)_ refers to the mapping. `any` is a special keyword that refers to any/all possible mappings.
+   - **`any/faz/rae`** **`<move>`** <br/>
+      The very first word here _(`any`)_ refers to the mapping. `any` is a special keyword that refers to any/all possible mappings.
 
-   Showbiz tries to abstract the actual bit ID numbers away to more easily allow sharing moves between different show formats, but you can still use them _(ex: `rae 166` to address Beach Bear's jaw)_
+      The `<move>` can either be a name or an ID.
+      
+      Showbiz tries to abstract the actual bit ID numbers away to more easily allow sharing moves between different show formats, but you can still use them _(ex: `rae 166` to address Beach Bear's jaw)_
 
+   - Block functions <br/>
+     
+     - `flow <speed>`
+       This function sets the speed at which the movement should move by. Any range between `0.1` and `2.0` is accepted.
 
 > [!NOTE]
 > Make sure to use VSCode and the [official VSCode extension](https://marketplace.visualstudio.com/items?itemName=FlooferLand.showbiz) while working with this format, as it is FAR easier
