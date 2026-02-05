@@ -17,6 +17,7 @@
 
 ### Blocks
 - [Staged Bot](https://github.com/FlooferLand/showbiz/wiki/Blocks:StagedBot)
+- [Show Parser](https://github.com/FlooferLand/showbiz/wiki/Blocks:ShowParser)
 
 > [!NOTE]
 > Avoid saving any links to pages on this wiki, as the links may break in the future
