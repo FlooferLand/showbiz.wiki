@@ -37,7 +37,7 @@ Inside your datapack:
    ```
 
 Inside your resource pack:
-1. You'd first need a model, which you'll make using Blockbench with the GeckoLib plugin and use the GeckoLib Animated Model format.
+1. Make a model by following the [modeling guide](https://github.com/FlooferLand/showbiz/wiki/Bot-models).
 2. Make a folder with your bot's ID _(`beach_bear_472` in our case)_ inside `assets:mypack/showbiz/bots/`
 3. Make the following folders inside: `models`, `textures`. Then drag your model and texture(s) in respectively _(the `*.geo.json` for the model, etc)_
 4. Make an `assets.toml`
