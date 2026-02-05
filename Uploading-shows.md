@@ -1,6 +1,7 @@
 In order to upload a show to a reel:
-1. Hold a reel in your hand _(get one from the creative inventory)_
-2. Run `/showbiz reelupload` and click on a tape's name.
+1. Add some `rshw`/`fshw` files into `.minecraft/showbiz/shows`
+2. Hold a reel in your hand _(get one from the creative inventory)_
+3. Run `/showbiz reelupload` and click on a tape's name.
 
 ![WEBP animation showing the command](https://github.com/user-attachments/assets/439fd418-dd19-4889-923d-6d13a24f672f)
 
