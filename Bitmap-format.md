@@ -42,13 +42,32 @@ I'll be dissecting it so its easier for you to understand how it works!
       
       Showbiz tries to abstract the actual bit ID numbers away to more easily allow sharing moves between different show formats, but you can still use them _(ex: `rae 166` to address Beach Bear's jaw)_
 
-   - Block functions <br/>
+   - Block functions _(look at the section below)_
+
+
+## Available block functions
+  
+- `flow <speed>` <br/>
+  This function sets the speed at which the movement should move by. Any range between `0.1` and `2.0` is accepted.
      
-     - `flow <speed>` <br/>
-       This function sets the speed at which the movement should move by. Any range between `0.1` and `2.0` is accepted.
+- `rotate <bone> <x> <y> <z>` <br/>
+  This function rotates a bone on an axis
      
-     - `rotate <bone> <x> <y> <z>` <br/>
-       This function rotates a bone on an axis
+- `move <bone> <x> <y> <z>` <br/>
+  This function moves a bone on an axis <br/>
+  _Currently only integer values are supported_
+
+- `anim <name>` <br/>
+  Plays an animation, if found any are found inside the bot's `model/*.animation.json` <br/>
+  Note that there are some restrictions on the animation name that you need to set up inside Blockbench:
+  - There must be two animations present, one postfixed with `on` and the other postfixed with `off`
+  - The animations all need to be prefixed with `animation.<bot_id>`
+  
+  For example, we have these in Blockbench: `animation.billy_bob.eyelids.on`, `animation.billy_bob.eyelids.off`
+  They are referenced as such in the bits file: `anim "eyelids"`
+  
+  
+
 
 > [!NOTE]
 > Make sure to use VSCode and the [official VSCode extension](https://marketplace.visualstudio.com/items?itemName=FlooferLand.showbiz) while working with this format, as it is FAR easier
