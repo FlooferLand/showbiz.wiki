@@ -1,4 +1,4 @@
-Showbiz, like all of Minecraft, requires [Blockbench](https://www.blockbench.net) for modeling.
+Showbiz, like all of Minecraft, requires [Blockbench](https://www.blockbench.net) for modeling, as Minecraft can only accept models that are made out of cubes.
 
 Make sure to install the GeckoLib plugin and create your model using the GeckoLib Animated Model format.
 
