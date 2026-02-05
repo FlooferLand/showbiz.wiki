@@ -1,1 +1,3 @@
-[Home](https://github.com/FlooferLand/showbiz/wiki)
+### Quick links
+
+- [Home](https://github.com/FlooferLand/showbiz/wiki)
