@@ -1,9 +1,9 @@
+## Intro
 Showbiz, like all of Minecraft, requires [Blockbench](https://www.blockbench.net) for modeling, as Minecraft can only accept models that are made out of cubes.
-
-Make sure to install the GeckoLib plugin and create your model using the GeckoLib Animated Model format.
 
 This isn't a Blockbench tutorial, so if you're stuck on using Blockbench there are several resources on YouTube!
 
+Make sure to install the GeckoLib plugin and create your model using the GeckoLib Animated Model format.
 
 ## Requirements
 
