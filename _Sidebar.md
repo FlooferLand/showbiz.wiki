@@ -12,6 +12,7 @@
 ### Addon creation
 
 - [Setting up a project](https://github.com/FlooferLand/showbiz/wiki/Addon-setup)
+- [The Bitmap format](https://github.com/FlooferLand/showbiz/wiki/Bitmap-format)
 
 ### Blocks
 - [Staged Bot](https://github.com/FlooferLand/showbiz/wiki/Blocks:StagedBot)
