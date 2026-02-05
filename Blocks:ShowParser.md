@@ -3,6 +3,12 @@
 
 ## Description
 
-The Show Parser is used to play back bits into a redstone signal
+The Show Parser listens to a show and outputs a redstone signal based off the bit filters you set.
+
+This can be used if you for example wanted to power a redstone lamp using a spotlight bit, or wanted to power other redstone circuitry, such as curtains.
+
+It also has a 2nd output which will tell you if the show is playing or not.
+
+## Example
 
 [java_3RsamrK1Xf.webm](https://github.com/user-attachments/assets/485abfbd-739c-4073-8101-5e49e647257e)
