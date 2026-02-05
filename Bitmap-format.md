@@ -44,8 +44,11 @@ I'll be dissecting it so its easier for you to understand how it works!
 
    - Block functions <br/>
      
-     - `flow <speed>`
+     - `flow <speed>` <br/>
        This function sets the speed at which the movement should move by. Any range between `0.1` and `2.0` is accepted.
+     
+     - `rotate <bone> <x> <y> <z>` <br/>
+       This function rotates a bone on an axis
 
 > [!NOTE]
 > Make sure to use VSCode and the [official VSCode extension](https://marketplace.visualstudio.com/items?itemName=FlooferLand.showbiz) while working with this format, as it is FAR easier
