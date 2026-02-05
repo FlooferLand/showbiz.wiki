@@ -58,7 +58,7 @@ I'll be dissecting it so its easier for you to understand how it works!
   _Currently only integer values are supported_
 
 - `anim <name>` <br/>
-  Plays an animation, if any are found inside the bot's `model/*.animation.json` <br/>
+  Plays an animation if any are found inside the bot's `models/<bot_id>.animation.json` <br/>
   Note that there are some restrictions on the animation name that you need to set up inside Blockbench:
   - There must be two animations present, one postfixed with `on` and the other postfixed with `off`
   - The animations all need to be prefixed with `animation.<bot_id>`
