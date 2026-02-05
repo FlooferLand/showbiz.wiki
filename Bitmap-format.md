@@ -45,6 +45,12 @@ I'll be dissecting it so its easier for you to understand how it works!
 
    - Block functions _(look at the section below)_
 
+3. This block chains together several `rotate` functions. <br/>
+   Functions are read from top to bottom, and will be executed at precisely the same time <br/>
+
+4. By using a comma, you can target several bit values to make them trigger the same block. <br/>
+   This just saves you time while writing, and makes things more readable.
+
 
 ## Available block functions
   
