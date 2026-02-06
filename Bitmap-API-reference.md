@@ -12,7 +12,7 @@
   _Currently only integer values are supported_
 
 - `anim <name>` <br/>
-  Plays an animation if any are found inside the bot's `models/<bot_id>.animation.json` <br/>
+  Plays a short movement animation if any are found inside the bot's `models/<bot_id>.animation.json` <br/>
   Note that there are some restrictions on the animation name that you need to set up inside Blockbench:
   - There must be two animations present, one postfixed with `on` that will be played and held when the bit first turns on, and the other postfixed with `off`
   - The animations all need to be prefixed with `animation.<bot_id>`
