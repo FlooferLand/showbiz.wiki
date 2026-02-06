@@ -47,7 +47,7 @@ I'll be dissecting it so its easier for you to understand how it works!
       
       Showbiz tries to abstract the actual bit ID numbers away to more easily allow sharing moves between different show formats, but you can still use them _(ex: `rae 166` to address Beach Bear's jaw)_
 
-   - Block functions _(look at the section below)_
+   - [Block functions](https://github.com/FlooferLand/showbiz/wiki/Bitmap-API-reference)
 
 3. This block chains together several `rotate` functions. <br/>
    Functions are read from top to bottom, and will be executed at precisely the same time <br/>
@@ -55,6 +55,6 @@ I'll be dissecting it so its easier for you to understand how it works!
 4. By using a comma, you can target several bit values to make them trigger the same block. <br/>
    This just saves you time while writing, and makes things more readable.
 
-
+## Block functions
 For more information, look at the [Bitmap API reference page](https://github.com/FlooferLand/showbiz/wiki/Bitmap-API-reference),
 as it lists all of the functions you can call
