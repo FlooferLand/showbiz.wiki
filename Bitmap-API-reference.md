@@ -1,7 +1,8 @@
 ## Available block functions
   
 - `flow <speed>` <br/>
-  This function sets the speed at which the movement should move by. Any range between `0.1` and `2.0` is accepted.
+  This function sets the speed at which the movement should move by. <br/>
+  Any range between `0.1` and `2.0` is accepted.
      
 - `rotate <bone> <x> <y> <z>` <br/>
   This function rotates a bone on an axis
