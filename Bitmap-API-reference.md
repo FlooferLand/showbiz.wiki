@@ -5,10 +5,10 @@
   Any range between `0.1` and `2.0` is accepted.
      
 - `rotate <bone> <x> <y> <z>` <br/>
-  This function rotates a bone on an axis
+  This function rotates a bone on an axis via the physics engine
      
 - `move <bone> <x> <y> <z>` <br/>
-  This function moves a bone on an axis <br/>
+  This function moves a bone on an axis via the physics engine <br/>
   _Currently only integer values are supported_
 
 - `anim <name>` <br/>
