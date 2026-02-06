@@ -77,6 +77,6 @@ I'll be dissecting it so its easier for you to understand how it works!
   For example, we have these in Blockbench: `animation.billy_bob.eyelids.on`, `animation.billy_bob.eyelids.off`
   They are referenced as such in the bits file: `anim "eyelids"`
   
-  **Animations are only recommended for complex movements** that can't be achieved using `rotate` and `move`. <br/>
-  They cannot work with the mod's physics engine, so they will often look stiff unless you manually bake wiggle into your animations
+  **Animations don't use the physics engine**, using `rotate` and `move` is recommended unless you need to perform a complex movement that's not possible through those functions. <br/>
+  Animations will end up looking stiff unless you manually bake wiggle into your animations, as the physics engine cannot process wiggle for animated movement
   
