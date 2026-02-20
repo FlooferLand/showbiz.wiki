@@ -3,6 +3,8 @@ Showbiz uses both a datapack and a resourcepack to define new bots, props, and a
 
 You don't need to bundle these inside a mod, but that does allow for more easy distribution on platforms such as Modrinth.
 
+If you struggle or need help, look through this mod's [data](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/data/showbiz) and [assets](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/assets/showbiz) folders, as this mod's built-in bots are in themselves an addon that's just packaged inside the mod!
+
 ## Basic pack setup
 1. Make a datapack and a resourcepack for your addon
 2. Inside your pack ID folder, make a folder called `showbiz` _(so it's for example `mypack/showbiz/`)_
