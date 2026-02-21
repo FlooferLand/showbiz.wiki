@@ -21,6 +21,8 @@ Make sure to install the GeckoLib plugin and create your model using the GeckoLi
 - Make a bone hierarchy that makes sense, and try to keep bones to a minimum. <br/>
   Don't use bones as folders, bones are joints, so only make a new bone if you need geometry to be under a joint that needs to move.
 - Don't make animations here unless you absolutely have to, as bots are mainly animated by the mod's physics engine using the bits file format.
+- Your model must have an ID, which is used in the later steps of addon development. For instance, Rolfe DeWolfe's ID is `rolfe_dewolfe`. <br/>
+  That is the full name of the animatronic, lowercase, using `snake_case` formatting. This will be used later.
 
 ## I'm done modeling!
 
