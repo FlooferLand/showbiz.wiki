@@ -15,12 +15,11 @@ Ex: ["how to make a Minecraft 1.21 datapack"](https://letmegooglethat.com/?q=how
 
 ## Basic pack setup
 1. Make a datapack and a resourcepack for your addon
+   - _For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack._
 2. Inside your pack ID folder, make a folder called `showbiz` _(so it's for example `mypack/showbiz/`)_
 
 > [!NOTE]
 > For the sake of clarity, paths showcased below will start with `assets:` to make it clear I'm referring to paths inside your resourcepack, and `data:` to refer to paths in your datapack.
-
-For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack.
 
 ## Bots
 Inside your datapack:
