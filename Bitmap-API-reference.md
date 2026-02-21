@@ -9,7 +9,6 @@
      
 - `move <bone> <x> <y> <z>` <br/>
   This function moves a bone on an axis via the physics engine <br/>
-  _Currently only integer values are supported_
 
 - `anim <name>` <br/>
   Plays a short movement animation if any are found inside the bot's `models/<bot_id>.animation.json` <br/>
