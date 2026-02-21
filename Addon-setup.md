@@ -5,7 +5,8 @@ If you're new to datapacks, [see this video](https://www.youtube.com/watch?v=E0B
 
 For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack.
 
-If you struggle or need help, look through this mod's [data](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/data/showbiz) and [assets](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/assets/showbiz) folders, as this mod's built-in bots are in themselves an addon that's just packaged inside the mod!
+If you struggle or need help, look through this mod's [data](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/data/showbiz) and [assets](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/assets/showbiz) folders, as this mod's built-in bots are in themselves an addon that's just packaged inside the mod! <br/>
+These folders mirror the same data/assets folders that are preset in datapacks and resourcepacks.
 
 Also, consider searching for these things, I'm not here to hold your hand! <br/>
 Ex: ["how to make a Minecraft 1.21 datapack"](https://letmegooglethat.com/?q=how+to+make+a+Minecraft+1.21+datapack),
