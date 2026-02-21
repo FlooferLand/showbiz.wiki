@@ -1,7 +1,10 @@
 ## Info
 Showbiz uses a plain old datapack and a resourcepack to define new bots, props, and all sorts. <br/>
 You just create a resourcepack in your Minecraft instance's resourcepacks folder, and a datapack in a world folder. <br/>
-If you're new to datapacks, [see this video](https://www.youtube.com/watch?v=E0BLq5Ll37c).
+
+If you're new to resourcepacks or datapacks, see these wiki pages:
+- [Creating a resourcepack _(Minecraft wiki)_](https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack#Creating_a_resource_pack)
+- [Creating a datapack _(Minecraft wiki)_](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack#Creating_a_data_pack)
 
 For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack.
 
