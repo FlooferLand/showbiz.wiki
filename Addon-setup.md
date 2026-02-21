@@ -1,12 +1,12 @@
 ## Info
 Showbiz uses a plain old datapack and a resourcepack to define new bots, props, and all sorts. <br/>
-You just create a resourcepack in your Minecraft instance's resourcepacks folder, and a datapack in the world folder. <br/>
+You just create a resourcepack in your Minecraft instance's resourcepacks folder, and a datapack in a world folder. <br/>
 If you're new to datapacks, [see this video](https://www.youtube.com/watch?v=E0BLq5Ll37c).
 
 For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack.
 
 If you struggle or need help, look through this mod's [data](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/data/showbiz) and [assets](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/assets/showbiz) folders, as this mod's built-in bots are in themselves an addon that's just packaged inside the mod! <br/>
-These folders mirror the same data/assets folders that are preset in datapacks and resourcepacks.
+These folders mirror the same data/assets folders that are present in datapacks and resourcepacks.
 
 If you're already stuck or confused, I can't help any further, please research these things yourself as they're well-documented Minecraft vanilla features! <br/>
 Ex: ["how to make a Minecraft 1.21 datapack"](https://letmegooglethat.com/?q=how+to+make+a+Minecraft+1.21+datapack),
