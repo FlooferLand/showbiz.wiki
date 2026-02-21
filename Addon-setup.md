@@ -1,7 +1,9 @@
 ## Info
-Showbiz uses both a datapack and a resourcepack to define new bots, props, and all sorts.
+Showbiz uses a plain old datapack and a resourcepack to define new bots, props, and all sorts. <br/>
+You just create a resourcepack in your Minecraft instance's resourcepacks folder, and a datapack in the world. <br/>
+If you're new to datapacks, [see this video](https://www.youtube.com/watch?v=E0BLq5Ll37c).
 
-You don't need to bundle these inside a mod, but that does allow for more easy distribution on platforms such as Modrinth.
+For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack.
 
 If you struggle or need help, look through this mod's [data](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/data/showbiz) and [assets](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/assets/showbiz) folders, as this mod's built-in bots are in themselves an addon that's just packaged inside the mod!
 
