@@ -6,8 +6,6 @@ If you're new to resourcepacks or datapacks, see these wiki pages:
 - [Creating a resourcepack _(Minecraft wiki)_](https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack#Creating_a_resource_pack)
 - [Creating a datapack _(Minecraft wiki)_](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack#Setting_up_your_data_pack)
 
-For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack.
-
 If you struggle or need help, look through this mod's [data](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/data/showbiz) and [assets](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/assets/showbiz) folders, as this mod's built-in bots are in themselves an addon that's just packaged inside the mod! <br/>
 These folders mirror the same data/assets folders that are present in datapacks and resourcepacks.
 
@@ -21,6 +19,8 @@ Ex: ["how to make a Minecraft 1.21 datapack"](https://letmegooglethat.com/?q=how
 
 > [!NOTE]
 > For the sake of clarity, paths showcased below will start with `assets:` to make it clear I'm referring to paths inside your resourcepack, and `data:` to refer to paths in your datapack.
+
+For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack.
 
 ## Bots
 Inside your datapack:
