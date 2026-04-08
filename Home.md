@@ -6,7 +6,7 @@ Use the panel on the right to navigate it
 
 > [!WARNING]
 > This mod is still in very early access, expect some of the mod's blocks to disappear when you update the mod. <br/>
-> There is also missing survival support for the most part, although that is an important planned feature.
+> The wiki here might be a bit outdated when it comes to the videos _(ex: showing outdated models for bots and blocks)_
 
 ### Quick setup
 View the ["Setting up shows" section](https://github.com/FlooferLand/showbiz/wiki/Setting-up-shows)
