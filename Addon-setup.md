@@ -62,7 +62,7 @@ Inside your resource pack:
    texture = "beach_bear_472"
    ```
 4. Make a `bitmap.bits` file and define all of the "bit to movement" translations there. <br/>
-   For more information, look at the [guide for working with the format](https://github.com/FlooferLand/showbiz/wiki/Bitmap-format)
+   For more information, please look at the [guide for working with the format](https://github.com/FlooferLand/showbiz/wiki/Bitmap-format) as it's the main thing you need to know about when making an addon
 
 This is what your resource pack hierarchy should look like for a bot whose ID is `billy_bob`:
 
