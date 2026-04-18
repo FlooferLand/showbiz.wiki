@@ -13,6 +13,11 @@ If you're already stuck or confused, I can't help any further, please research t
 Ex: ["how to make a Minecraft 1.21 datapack"](https://letmegooglethat.com/?q=how+to+make+a+Minecraft+1.21+datapack),
 ["how to make a Minecraft 1.21 resourcepack"](https://letmegooglethat.com/?q=how+to+make+a+Minecraft+1.21+resourcepack)
 
+> [!NOTE]
+> We have a template project that skips over a lot of this setup and makes it more convenient to package mods!
+> 
+> See https://github.com/FlooferLand/showbiz-addon-template
+
 ## Basic pack setup
 1. Make a datapack and a resourcepack for your addon
    - _For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack._
