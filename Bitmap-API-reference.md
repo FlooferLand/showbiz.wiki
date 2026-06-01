@@ -21,4 +21,8 @@
   
   **Animations don't use the physics engine**, using `rotate` and `move` is recommended unless you need to perform a complex movement that's not possible through those functions. <br/>
   Animations will end up looking stiff unless you manually bake wiggle into your animations, as the physics engine cannot process wiggle for animated movement
-  
+
+- `type <effect|..>` <br/>
+  Specify the type of movement. <br/>
+  Currently supported types:
+  - `effect`: Disables sounds for the movements
