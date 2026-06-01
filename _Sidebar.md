@@ -20,6 +20,7 @@
 - [Staged Bot](https://github.com/FlooferLand/showbiz/wiki/Blocks:StagedBot)
 - [Show Parser](https://github.com/FlooferLand/showbiz/wiki/Blocks:ShowParser)
 - [Show Selector](https://github.com/FlooferLand/showbiz/wiki/Blocks:ShowSelector)
+- [Monitor](https://github.com/FlooferLand/showbiz/wiki/Blocks:Monitor)
 
 > [!NOTE]
 > Avoid saving any links to pages on this wiki, as the links may break in the future
