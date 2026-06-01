@@ -25,4 +25,8 @@
 - `type <effect|..>` <br/>
   Specify the type of movement. <br/>
   Currently supported types:
-  - `effect`: Disables sounds for the movements
+  - `effect`: Disables sounds for the movement
+
+- `wigglemul <number>` <br/>
+  Adjusts how strong the bones will wiggle for this movement. <br/>
+  Note that this is _VERY_ experimental and it may be changed or even removed.
