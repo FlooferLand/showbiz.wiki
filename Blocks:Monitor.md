@@ -8,3 +8,7 @@ The monitor allows you to play videos for shows!
 In order for this to work, you need to install [FFmpeg](https://ffmpeg.org)
 
 You can then place an MP4 file next to the show, and it will automatically be loaded onto the monitor with its respective show file.
+
+Make sure the show file and the video have the same name. Example:
+- `My Cool Show.rshw`
+- `My Cool Show.mp4`
