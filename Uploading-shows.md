@@ -1,5 +1,8 @@
+> [!NOTE]
+> You can open the shows folder by right-clicking a reel and pressing the "Open in file manager" button in the reel upload screen
+
 In order to upload a show to a reel:
-1. Add some `rshw`/`fshw` files into `.minecraft/showbiz/shows` _(".minecraft" here refers to where your game is installed, create the folders if necessary)_
+1. Add some `rshw`/`fshw` files into your game's `showbiz/shows` folder
 2. Hold a reel in your hand _(get one from the creative inventory)_
 3. Right-click to open the upload screen, or run `/showbiz reelupload`.
 4. Select a tape to upload to the reel
