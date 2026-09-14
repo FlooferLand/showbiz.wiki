@@ -1,3 +1,5 @@
+![bedrock sux](https://raw.githubusercontent.com/FlooferLand/showbiz/dd88f2ea8e30dda1cc41e3424a4f190634d6e4ab/marketing/bedrock.svg)
+
 While I would be down to make a Bedrock port of the Showbiz mod, this isn't very possible.
 
 Showbiz relies on RR Engine shows being read from the disk, and Bedrock uses heavily sandboxed JavaScript, making it impossible to do this.
