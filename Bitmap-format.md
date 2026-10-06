@@ -7,7 +7,9 @@ and being able to tell the engine how you want every individual part of the bot 
 
 
 > [!NOTE]
-> Make sure to use VSCode and the [official VSCode extension](https://marketplace.visualstudio.com/items?itemName=FlooferLand.showbiz) while working with this format, as it is FAR easier
+> Make sure to use either the [VSCode extension](https://marketplace.visualstudio.com/items?itemName=FlooferLand.showbiz) or the [Intellij plugin](https://plugins.jetbrains.com/plugin/34710-showbiz) while working with this format as it is FAR easier
+> 
+> If you've never used either, we recommend [VSCode](https://code.visualstudio.com), and you can manually install the Showbiz extension via the extensions panel on the left
 
 
 ## Examples
