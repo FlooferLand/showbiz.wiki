@@ -1,4 +1,5 @@
-If you're newer to Minecraft, modifying games, or are stuck somewhere, this is the page for you!
+If you're newer to Minecraft, modifying games, or you are stuck somewhere, this is the page for you!
+
 
 > [!NOTE]
 > - "Mod" refers to a modification of a game, in this context a bundled `.jar` file
