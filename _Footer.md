@@ -1,0 +1,1 @@
+If you spotted any problems or inaccuracies, feel free to open up an [issue](https://github.com/FlooferLand/showbiz/issues), a [pull request](https://github.com/FlooferLand/showbiz/pulls), or email me at `yunaflarf at g mail dot com` _(turned it weird so bots won't send me spam mail)_
