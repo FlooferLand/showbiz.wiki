@@ -7,8 +7,8 @@ Bedrock Edition is far more limiting than Java Edition for developers.
 
 It's currently impossible to stream show audio to it.
 
-The best I could do is have you run a companion app on your PC that converts rshw shows into a format Bedrock can read, which you will have to manually load into your worlds. Which just sounds annoying
-
+The best I could do is have you run a companion app on your PC that converts rshw shows into a format Bedrock can read, which you will have to manually load into your worlds, and any time you wish to add a new show you would have to reload your world.
+I'll have to look into how possible it is though, and we're currently focusing on polishing up the Java Edition mod so I don't have much free time.
 
 If you play Bedrock Edition on your phone, you CAN actually play the Showbiz mod since Java Edition can run on Android devices through [Amethyst](https://github.com/AngelAuraMC/Amethyst-Android) _(previously known as Pojav Launcher)_
 
