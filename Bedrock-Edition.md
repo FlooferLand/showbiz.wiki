@@ -1,9 +1,22 @@
 ![bedrock sux](https://raw.githubusercontent.com/FlooferLand/showbiz/main/marketing/bedrock.svg)
 
-While I would be down to make a Bedrock port of the Showbiz mod, this isn't very possible.
+
+## For short
+
+Bedrock Edition is far more limiting than Java Edition for developers.
+
+It's currently impossible to stream show audio to it.
+
+The best I could do is have you run a companion app on your PC that converts rshw shows into a format Bedrock can read, which you will have to manually load into your worlds. Which just sounds annoying
+
+
+If you play Bedrock Edition on your phone, you CAN actually play the Showbiz mod since Java Edition can run on Android devices through [Amethyst](https://github.com/AngelAuraMC/Amethyst-Android) _(previously known as Pojav Launcher)_
+
+
+## More info
 
 Showbiz relies on RR Engine shows being read from the disk, and Bedrock uses heavily sandboxed JavaScript, making it impossible to do this.
-Not to mention, trying to read a 500+ MB show file using JavaScript alone would freeze either the game or your entire device.
+Not to mention, trying to read a 500+ MB show file using JavaScript alone would freeze either the game or your entire device, so in any solution I come up with, you would need a PC to run a program, and at that point you may as well be using Java Edition.
 
 Showbiz on Bedrock _would_ be possible if I had access to C++, but that would require me being a [Minecraft marketplace partner](https://www.minecraft.net/en-us/partner), and unfortunately I don't think they accept Java Edition mods as "Proven Experience"
 
