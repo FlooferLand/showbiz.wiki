@@ -10,7 +10,7 @@
 - [Setting up shows](https://github.com/FlooferLand/showbiz/wiki/Setting-up-shows)
 - [Automatic shows](https://github.com/FlooferLand/showbiz/wiki/Automatic-shows)
 - [Controlling real bots](https://github.com/FlooferLand/showbiz/wiki/Controlling-real-bots)
-- [Thoughts on Bedrock Edition](https://github.com/FlooferLand/showbiz/wiki/Bedrock-Edition)
+- [We physically can't port to Bedrock Edition](https://github.com/FlooferLand/showbiz/wiki/Bedrock-Edition)
 
 ### Addon creation
 
