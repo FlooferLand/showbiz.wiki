@@ -56,17 +56,14 @@ Inside your resource pack:
 1. Make a model by following the [modeling guide](https://github.com/FlooferLand/showbiz/wiki/Bot-models).
 2. Make a folder with your bot's ID _(`beach_bear_472` in our case)_ inside `assets:mypack/showbiz/bots/`
 3. Make the following folders inside: `models`, `textures`. Then drag your model and texture(s) in respectively _(the `*.geo.json` for the model, etc)_
-4. Make an `assets.toml`
-   ```toml
-   [variants.default]
-   texture = "beach_bear_472"
-   ```
 4. Make a `bitmap.bits` file and define all of the "bit to movement" translations there. <br/>
    For more information, please look at the [guide for working with the format](https://github.com/FlooferLand/showbiz/wiki/Bitmap-format) as it's the main thing you need to know about when making an addon
 
 This is what your resource pack hierarchy should look like for a bot whose ID is `billy_bob`:
 
 <img width="333" height="277" alt="image" src="https://github.com/user-attachments/assets/d85c6236-8401-4c0b-bfaf-13e1f1cf9a33" />
+
+(assets.toml is optional for Showbiz 0.6.0 and up and it's a bit of a work-in-progress)
 
 
 > [!WARNING]
