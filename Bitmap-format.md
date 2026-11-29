@@ -3,7 +3,7 @@ The Bitmap format _(.bits)_ is used to map bones to bit values.
 For instance, bones tied to bit 166 will be moved when bit 166 is triggered.
 
 I made this format as no other RR-compatible engine has a way to add brand new user-made characters,
-and being able to tell the engine how you want every individual part of the bot to react when a bit value is sent out is important for features like physics.
+and being able to tell the engine how you want every individual part of the bot to react when a bit value is sent out is important for obvious reasons.
 
 
 > [!NOTE]
