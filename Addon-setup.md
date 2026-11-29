@@ -67,4 +67,4 @@ This is what your resource pack hierarchy should look like for a bot whose ID is
 
 > [!WARNING]
 > Addon creation is still somewhat undocumented. <br/>
-> Consider joining our [Discord server](https://discord.gg/K7r6uHT6Xd) for support!
+> Consider joining our [Discord server](https://discord.gg/MhdfeYdEg9) for support!
