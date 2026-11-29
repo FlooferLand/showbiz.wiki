@@ -1,7 +1,21 @@
 ## Intro
-Showbiz, like all of Minecraft, requires [Blockbench](https://www.blockbench.net) for modeling, as Minecraft can only accept models that are made out of cubes.
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/65d2ea7f-5ebb-4921-a003-79c5b438b8ad" />
+You should first ask yourself if your addon is worth making, check around if someone has already made an addon that has what you're trying to do so you won't waste any time!
+
+In general you should try and avoid making low quality retextures of the base Showbiz bots, or you should at least use [the variant system](https://github.com/FlooferLand/showbiz/wiki/Bot-assets) to pack several retextures into one singular bot, as 20 separate bots that are all retextures of the same bot floods the entire bot selection screen and makes scrolling through addons hell.
+
+<img width="50%" alt="java_1pxs0gkBV9" src="https://github.com/user-attachments/assets/f68880db-a8a8-4eae-9da5-0c26eeb69322" />
+
+_(no hate to these addons, they were made before the variant system, but it's become a real problem!)_
+
+
+
+## Software
+
+Showbiz like most of Minecraft requires [Blockbench](https://www.blockbench.net) for modeling, as Minecraft can only accept models that are made out of cubes.
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8d6bb37b-c52d-4a49-8512-8ee0c4061b30" />
+
 
 This isn't a Blockbench tutorial, so if you're stuck on using Blockbench there are several resources on YouTube!
 
