@@ -2,7 +2,7 @@
 
 You should first ask yourself if your addon is worth making, check around if someone has already made an addon that has what you're trying to do so you won't waste any time!
 
-In general you should try and avoid making low quality retextures of the base Showbiz bots, or you should at least use [the variant system](https://github.com/FlooferLand/showbiz/wiki/Bot-assets) to pack several retextures into one singular bot, as 20 separate bots that are all retextures of the same bot floods the entire bot selection screen and makes scrolling through addons hell.
+In general you should try and avoid making low quality retextures of the base Showbiz bots, using old Showbiz mod assets, or you should at least use [the variant system](https://github.com/FlooferLand/showbiz/wiki/Bot-assets) to pack several retextures and remodels of the same bot into one singular bot, as 20 separate bots that are all retextures of the same bot floods the entire bot selection screen and makes scrolling through addons hell.
 
 <img width="50%" alt="java_1pxs0gkBV9" src="https://github.com/user-attachments/assets/f68880db-a8a8-4eae-9da5-0c26eeb69322" />
 
