@@ -4,6 +4,8 @@
   </div>
 </a>
 
+## THE WIKI IS BEING REWRITTEN FOR 0.6.0!!
+
 ### User pages
 
 - [Uploading shows](https://github.com/FlooferLand/showbiz/wiki/Uploading-shows)
