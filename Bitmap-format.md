@@ -44,12 +44,12 @@ I'll be dissecting it so its easier for you to understand how it works!
 
    For instance, this reacts to Beach Bear's mouth/jaw bit for both RAE Beach and WP5 Beach.
 
-   - **`any/rae/wp5/faz`** **`<move>`** <br/>
+   - **`any/rae/wp5/faz`** **`<bit>`** <br/>
       The very first word here _(`wp5`)_ refers to the Wolf-Pack 5 mapping, and `rae` here would refer to the Rock-afire mapping. <br/>
       These are indeed the same mapping reference names we set at the start of the file. <br/>
-      This line filters for either the Wolf-Pack 5 "38" bit, OR Rock-afire Explosion's 166th bit <br/>
+      This line filters for either the Wolf-Pack 5 "38" bit, _OR_ Rock-afire Explosion's "166" bit <br/>
 
-      There is also `any` we could use, which is a special keyword that refers to any/all possible mappings.
+      There is also `any` we could use, which is a special keyword that refers to any/all possible mappings, which you can use for custom bots that don't use any mappings Showbiz comes with.
 
       `flow` and `rotate` here are something called a command, and the inside of a block is sorta similar to Minecraft's command system if you're familiar, just without any slashes starting the lines.
       
