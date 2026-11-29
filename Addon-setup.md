@@ -1,13 +1,13 @@
 ## Info
-Showbiz uses a plain old datapack and a resourcepack to define new bots, props, and all sorts. <br/>
-You just create a resourcepack in your Minecraft instance's resourcepacks folder, and a datapack in a world folder. <br/>
+Showbiz for now uses a plain old data pack and a resource pack to define new bots, props, and all sorts. <br/>
+You just create a resource pack in your Minecraft instance's resource packs folder, and a data pack in a world folder. <br/>
 
-If you're new to resourcepacks or datapacks, see these wiki pages:
-- [Creating a resourcepack _(Minecraft wiki)_](https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack#Creating_a_resource_pack)
-- [Creating a datapack _(Minecraft wiki)_](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack#Setting_up_your_data_pack)
+If you're new to resource packs or data packs, see these wiki pages:
+- [Creating a resource pack _(Minecraft wiki)_](https://minecraft.wiki/w/Tutorial:Creating_a_resource_pack#Creating_a_resource_pack)
+- [Creating a data pack _(Minecraft wiki)_](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack#Setting_up_your_data_pack)
 
 If you struggle or need help, look through this mod's [data](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/data/showbiz) and [assets](https://github.com/FlooferLand/showbiz/tree/main/src/main/resources/assets/showbiz) folders, as this mod's built-in bots are in themselves an addon that's just packaged inside the mod! <br/>
-These folders mirror the same data/assets folders that are present in datapacks and resourcepacks.
+These folders mirror the same data/assets folders that are present in data packs and resource packs.
 
 If you're already stuck or confused, I can't help any further, please research these things yourself as they're well-documented Minecraft vanilla features! <br/>
 Ex: ["how to make a Minecraft 1.21 datapack"](https://letmegooglethat.com/?q=how+to+make+a+Minecraft+1.21+datapack),
@@ -19,15 +19,16 @@ Ex: ["how to make a Minecraft 1.21 datapack"](https://letmegooglethat.com/?q=how
 > See https://github.com/FlooferLand/showbiz-addon-template
 
 ## Basic pack setup
-1. Make a datapack and a resourcepack for your addon
-   - _For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resourcepack / datapack._
+1. Make a data pack and a resource pack for your addon
+   - _For easier distribution on platforms like Modrinth, you'll usually bundle these inside a mod, or a 2-in-1 resource pack / data pack._ <br/>
+     Mods are just zip files renamed to `*.jar` that contain both an `assets` and `data` folder at their root, as well as a [fabric.mod.json](https://docs.fabricmc.net/develop/loader/fabric-mod-json) and a [META-INF/neoforge.mods.toml](https://docs.neoforged.net/docs/gettingstarted/modfiles/#neoforgemodstoml)
 2. Inside your pack ID folder, make a folder called `showbiz` _(so it's for example `mypack/showbiz/`)_
 
 > [!NOTE]
-> For the sake of clarity, paths showcased below will start with `assets:` to make it clear I'm referring to paths inside your resourcepack, and `data:` to refer to paths in your datapack.
+> For the sake of clarity, paths showcased below will start with `assets:` to make it clear I'm referring to paths inside your resource pack, and `data:` to refer to paths in your data pack.
 
 ## Bots
-Inside your datapack:
+Inside your data pack:
 1. Create an addon definition file _(`data:mypack/showbiz/showbiz.addon.toml`)_
 2. There is no toml scheme yet so, just copy and modify the block below into that file:
    ```toml
@@ -46,8 +47,6 @@ Inside your datapack:
    [beach_bear_472]
    name = "Beach Bear (472)"
    authors = ["Beach Bear fan 123"]
-   accepts.rockafire = true
-   accepts.fnaf1 = true
 
    # [..] - other bots listed in this file as well
    ```
@@ -63,7 +62,7 @@ This is what your resource pack hierarchy should look like for a bot whose ID is
 
 <img width="333" height="277" alt="image" src="https://github.com/user-attachments/assets/d85c6236-8401-4c0b-bfaf-13e1f1cf9a33" />
 
-(assets.toml is optional for Showbiz 0.6.0 and up and it's a bit of a work-in-progress)
+(assets.toml is optional and you can use it to define variants, which allows for easy retextures and different outfits for bots, see [the bot variants page](https://github.com/FlooferLand/showbiz/wiki/Bot-variants))
 
 
 > [!WARNING]
