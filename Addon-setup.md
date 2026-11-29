@@ -14,7 +14,7 @@ Ex: ["how to make a Minecraft 1.21 datapack"](https://letmegooglethat.com/?q=how
 ["how to make a Minecraft 1.21 resourcepack"](https://letmegooglethat.com/?q=how+to+make+a+Minecraft+1.21+resourcepack)
 
 > [!NOTE]
-> We have a template project that skips over a lot of this setup and makes it more convenient to package mods!
+> We have a somewhat experimental template project that skips over a lot of this setup and makes it more convenient to package mods!
 > 
 > See https://github.com/FlooferLand/showbiz-addon-template
 
