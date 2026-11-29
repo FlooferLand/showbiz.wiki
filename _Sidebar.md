@@ -4,8 +4,6 @@
   </div>
 </a>
 
-## THE WIKI IS BEING REWRITTEN FOR 0.6.0!!
-
 ### User pages
 
 - [Installation](https://github.com/FlooferLand/showbiz/wiki/Installation)
