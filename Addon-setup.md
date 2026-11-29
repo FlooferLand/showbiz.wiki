@@ -62,7 +62,7 @@ This is what your resource pack hierarchy should look like for a bot whose ID is
 
 <img width="333" height="277" alt="image" src="https://github.com/user-attachments/assets/d85c6236-8401-4c0b-bfaf-13e1f1cf9a33" />
 
-(assets.toml is optional and you can use it to define variants, which allows for easy retextures and different outfits for bots, see [the bot variants page](https://github.com/FlooferLand/showbiz/wiki/Bot-variants))
+(`assets.toml` is optional and you can use it to define variants, which allows for easy retextures and different outfits for bots, see [the bot assets page](https://github.com/FlooferLand/showbiz/wiki/Bot-assets))
 
 
 > [!WARNING]
