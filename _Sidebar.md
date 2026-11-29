@@ -16,9 +16,9 @@
 
 ### Addon creation
 
-- [Setting up a project](https://github.com/FlooferLand/showbiz/wiki/Addon-setup)
-- [The Bitmap format](https://github.com/FlooferLand/showbiz/wiki/Bitmap-format) _([API reference](https://github.com/FlooferLand/showbiz/wiki/Bitmap-API-reference))_
-- [Modeling bots](https://github.com/FlooferLand/showbiz/wiki/Bot-models)
+1. [Setting up a project](https://github.com/FlooferLand/showbiz/wiki/Addon-setup)
+2. [Modeling bots](https://github.com/FlooferLand/showbiz/wiki/Bot-models)
+3. [The Bitmap format](https://github.com/FlooferLand/showbiz/wiki/Bitmap-format) _([API reference](https://github.com/FlooferLand/showbiz/wiki/Bitmap-API-reference))_
 - [The bot assets file](https://github.com/FlooferLand/showbiz/wiki/Bot-assets)
 - [The bot physics file](https://github.com/FlooferLand/showbiz/wiki/Bot-physics)
 
