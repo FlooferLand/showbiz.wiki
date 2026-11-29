@@ -14,49 +14,50 @@ and being able to tell the engine how you want every individual part of the bot 
 
 ## Examples
 
-An example bits file is available [here](https://github.com/FlooferLand/showbiz/blob/main/src/main/resources/assets/showbiz/showbiz/bots/billy_bob/bitmap.bits) _(or browse this mod's repository and look inside `src/main/resources/assets/showbiz/showbiz/*`)_
+An example bits file is available [here](https://github.com/FlooferLand/showbiz/blob/main/src/main/resources/assets/showbiz-wp5/showbiz/bots/beach_bear/bitmap.bits) _(or browse this mod's repository and look inside `src/main/resources/assets/showbiz/showbiz/*`)_
 
 
 ## Guide
 
 Say we are working with this file:
 
-<img height="320px" alt="image" src="https://github.com/user-attachments/assets/3429e178-cf8f-45f6-ab5d-6400a7e6a3ac" />
+<img width="390" height="410" alt="image" src="https://github.com/user-attachments/assets/b3754a73-92ea-4c8e-8eec-f33dd88f487a" />
+
 
 
 I'll be dissecting it so its easier for you to understand how it works!
 
-1. We first set up the mappings to for example tell Showbiz we'll be using Billy Bob if players are trying to
-   play a standard RR Engine tape, or Bonnie if they're trying to play a Faz-Anim tape.
+1. These two lines might seem a bit redundant, but they are very important.
+   We first set up the mappings to tell Showbiz we'll be using Rock-afire's Beach Bear if players are trying to
+   play a Rock-afire (RAE) show, or Wolf-Pack 5's Beach Bear if they're trying to play a Wolf-Pack 5 (WP5) show.
 
-   <img height="50" alt="image" src="https://github.com/user-attachments/assets/ed58f55a-a82f-4710-981e-0927355c5e32" />
+   <img width="164" height="50" alt="image" src="https://github.com/user-attachments/assets/d024bd11-4227-45c6-801a-8598a20503b2" />
 
-   This is because Showbiz tries to maintain support for several RR Engine formats, as it is a bummer making a tape for one engine
-   and not being able to play it on another, especially as many share common characters _(ex: both Beach Bear and Bonnie have a guitar, a body tilt movement, etc)_
+   This is because Showbiz tries to maintain support for several RR Engine formats and characters, which allows you to for instance play a Rock-afire show on the Wolf-Pack 5 _(in this example, both RAE Beach Bear and WP5 have roughly the same movements and are mapped together)_
 
 2. Next is a block.
    
-   <img height="96" alt="image" src="https://github.com/user-attachments/assets/882cfc58-4224-4c8f-b497-53aa8ed101f0" />
+   <img width="253" height="145" alt="image" src="https://github.com/user-attachments/assets/a574b749-aea3-4788-906c-fb41ef23653b" />
+
 
    Blocks are responsible for performing actions when a bit value is received.
 
-   For instance, this reacts to the `body_lean` it receives from any mapping. In our case, that is either Billy Bob's or Bonnie's `body_lean`.
+   For instance, this reacts to Beach Bear's mouth/jaw bit for both RAE Beach and WP5 Beach.
 
-   - **`any/faz/rae`** **`<move>`** <br/>
-      The very first word here _(`any`)_ refers to the mapping. `any` is a special keyword that refers to any/all possible mappings.
+   - **`any/rae/wp5/faz`** **`<move>`** <br/>
+      The very first word here _(`wp5`)_ refers to the Wolf-Pack 5 mapping, and `rae` here would refer to the Rock-afire mapping. <br/>
+      These are indeed the same mapping reference names we set at the start of the file. <br/>
+      This line filters for either the Wolf-Pack 5 "38" bit, OR Rock-afire Explosion's 166th bit <br/>
 
-      The `<move>` can either be a name or an ID.
+      There is also `any` we could use, which is a special keyword that refers to any/all possible mappings.
+
+      `flow` and `rotate` here are something called a command, and the inside of a block is sorta similar to Minecraft's command system if you're familiar, just without any slashes starting the lines.
       
-      Showbiz tries to abstract the actual bit ID numbers away to more easily allow sharing moves between different show formats, but you can still use them _(ex: `rae 166` to address Beach Bear's jaw)_
-
-   - [Block functions](https://github.com/FlooferLand/showbiz/wiki/Bitmap-API-reference)
-
-3. This block chains together several `rotate` functions. <br/>
-   Functions are read from top to bottom, and will be executed at precisely the same time <br/>
-
-4. By using a comma, you can target several bit values to make them trigger the same block. <br/>
-   This just saves you time while writing, and makes things more readable.
+      The first `flow` command tells it to set the `speed` to in `0.7` and out `1.0`. <br/>
+      This works with the same values RR Engine's flows use for compatibility reasons, and shares the same `speed`/`accel`/`smash`/`smash_speed`.
+      
+      The first `rotate` makes the `Jaw` bone rotate -35 degrees on the `x` axis
 
 ## Block functions
 For more information, look at the [Bitmap API reference page](https://github.com/FlooferLand/showbiz/wiki/Bitmap-API-reference),
-as it lists all of the functions you can call
+as it lists all of the commands you can call
