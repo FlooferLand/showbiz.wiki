@@ -2,7 +2,7 @@
 
 ### Setup
 1. Get a wand; This fancy tool that doesn't look at all like a pneumatic cylinder is used to manage connections
-2. Place down a [Bot](https://github.com/FlooferLand/showbiz/wiki/Items:Bot), Reel-To-Reel, and Greybox
+2. Place down a Bot, Reel-To-Reel, and Greybox
     - Right click on the bot to switch configurations
 3. Connect your Greybox to the Reel-To-Reel using the Wand.
     - The Greybox is responsible for processing, the Reel-To-Reel reads tape off your reel
