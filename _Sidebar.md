@@ -24,6 +24,7 @@
 - [Staged Bot](https://github.com/FlooferLand/showbiz/wiki/Blocks:StagedBot)
 - [Show Parser](https://github.com/FlooferLand/showbiz/wiki/Blocks:ShowParser)
 - [Show Selector](https://github.com/FlooferLand/showbiz/wiki/Blocks:ShowSelector)
+- [Show Bridge](https://github.com/FlooferLand/showbiz/wiki/Blocks:ShowBridge)
 - [Monitor](https://github.com/FlooferLand/showbiz/wiki/Blocks:Monitor)
 
 > [!NOTE]
