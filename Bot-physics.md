@@ -8,4 +8,5 @@ You can use this file to apply all sorts of physics to your bots.
 
 ## File example
 
-<img width="371" height="261" alt="image" src="https://github.com/user-attachments/assets/0ae55a20-d07e-4c1f-84af-402d933ff66c" />
+<img width="400" height="651" alt="image" src="https://github.com/user-attachments/assets/616a54fb-ef98-4a77-9df9-e3add96643cb" />
+
