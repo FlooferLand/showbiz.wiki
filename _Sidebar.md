@@ -8,6 +8,7 @@
 
 ### User pages
 
+- [Installation](https://github.com/FlooferLand/showbiz/wiki/Installation)
 - [Uploading shows](https://github.com/FlooferLand/showbiz/wiki/Uploading-shows)
 - [Setting up shows](https://github.com/FlooferLand/showbiz/wiki/Setting-up-shows)
 - [Automatic shows](https://github.com/FlooferLand/showbiz/wiki/Automatic-shows)
