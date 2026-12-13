@@ -1,1 +1,1 @@
-See [Lights]()
+See the [[Lights]] page
