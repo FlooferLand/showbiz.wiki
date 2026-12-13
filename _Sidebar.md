@@ -12,6 +12,7 @@
 - [Automatic shows](https://github.com/FlooferLand/showbiz/wiki/Automatic-shows)
 - [Controlling real bots](https://github.com/FlooferLand/showbiz/wiki/Controlling-real-bots)
 - [We physically can't port to Bedrock Edition](https://github.com/FlooferLand/showbiz/wiki/Bedrock-Edition)
+- [How to make lights work](https://github.com/FlooferLand/showbiz/wiki/Lights)
 
 ### Addon creation
 
@@ -27,6 +28,8 @@
 - [Show Selector](https://github.com/FlooferLand/showbiz/wiki/Blocks:ShowSelector)
 - [Show Bridge](https://github.com/FlooferLand/showbiz/wiki/Blocks:ShowBridge)
 - [Monitor](https://github.com/FlooferLand/showbiz/wiki/Blocks:Monitor)
+- [Spotlight](https://github.com/FlooferLand/showbiz/wiki/Blocks:Spotlight)
+- [Floodlight](https://github.com/FlooferLand/showbiz/wiki/Blocks:Floodlight)
 
 > [!NOTE]
 > Avoid saving any links to pages on this wiki, as the links may break in the future
